@@ -1,0 +1,22 @@
+{
+  "name": "isgflow-document-aware-mistral",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Belge türüne göre dinamik sorular ve Mistral AI ile İSG evrakı oluşturma uygulaması",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js",
+    "netlify:dev": "netlify dev",
+    "netlify:deploy": "netlify deploy --build",
+    "netlify:prod": "netlify deploy --build --prod"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0"
+  }
+}
